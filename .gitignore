@@ -32,6 +32,7 @@ out/
 .vscode/
 
 ### Package Files ###
+!artifacts/*.jar
 *.jar
 *.war
 *.nar
